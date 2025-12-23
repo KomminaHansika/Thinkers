@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Minimum Days to Make M Bouquets - Stepwise Visual</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<h1>Minimum Days to Make M Bouquets - Stepwise Visual</h1>
+
+<div class="inputs">
+  <label for="bloomInput">Bloom Days (comma separated):</label>
+  <input id="bloomInput" type="text" value="1,10,3,10,2" size="30" aria-label="Bloom Days array" />
+
+  <label for="mInput">M (Bouquets):</label>
+  <input id="mInput" type="number" value="3" min="1" aria-label="Number of Bouquets" />
+
+  <label for="kInput">K (Flowers per bouquet):</label>
+  <input id="kInput" type="number" value="1" min="1" aria-label="Flowers per bouquet" />
+
+  <button id="startBtn">Start Visualization</button>
+  <button id="stepBtn" disabled>Next Step</button>
+</div>
+
+<div class="array-container" aria-label="Bloom day array visualization" id="arrayContainer"></div>
+
+<!-- Pointer labels -->
+<div class="pointer-labels">
+  <div><span class="pointer low" id="lowPointerLabel">Low</span></div>
+  <div><span class="pointer mid" id="midPointerLabel">Mid</span></div>
+  <div><span class="pointer high" id="highPointerLabel">High</span></div>
+</div>
+
+<div class="final-answer" id="finalAnswer" role="alert" aria-live="assertive"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
